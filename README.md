@@ -172,7 +172,7 @@
 - [Tor Browser](https://www.torproject.org/getinvolved/volunteer.html.en#project-torbrowser) - Easy-to-use, portable package of Tor, HTTPS-Everywhere, NoScript, TorLauncher, Torbutton, and a Firefox fork, all preconfigured to work together out of the box.
 - [Tor Browser Manual](https://tb-manual.torproject.org/) - Official user documentation for Tor Browser.
 
-- [BrowserBox](https://browserbox.io/go/int-awesome-tor?to=evaluate) - Commercial remote browser with `bbx tor-run --anonymize` for routing the remote browser's traffic through Tor.
+- [BrowserBox](https://browserbox.io) - Commercial remote browser with `bbx tor-run --anonymize` for routing the remote browser's traffic through Tor.
 
 # Tor protocol implementations
 
