@@ -43,6 +43,7 @@
 
 - [Anonbib](https://www.torproject.org/getinvolved/volunteer.html.en#project-anonbib) - List of important papers in the field of anonymity. It's also a set of scripts to generate the website from Latex (bibtex). If we're missing any important papers, please let us know!
 - [Connecting to an authenticated Onion service](https://github.com/AnarchoTechNYC/meta/wiki/Connecting-to-an-authenticated-Onion-service) - Guided procedure written for laypeople describing how to configure a Tor client to connect to authenticated Onion services.
+- [Qubes vs Tails vs Whonix](https://secure-os.org/articles/qubes-vs-tails-vs-whonix/) - Threat-model comparison of the three Tor-related desktop systems (targeted malware, device seizure, traffic analysis, identity linkage, host compromise) with a decision matrix and hardware notes.
 - [Scaling Tor hidden services](https://www.benthamsgaze.org/2015/11/17/scaling-tor-hidden-services) - Article on scaling Onion services.
 
 # Bridge tools
