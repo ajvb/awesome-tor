@@ -171,6 +171,7 @@
 - [NoScript](https://noscript.net/) - Javascript execution blocking Firefox extension that ships in Tor Browser.
 - [Tor Browser](https://www.torproject.org/getinvolved/volunteer.html.en#project-torbrowser) - Easy-to-use, portable package of Tor, HTTPS-Everywhere, NoScript, TorLauncher, Torbutton, and a Firefox fork, all preconfigured to work together out of the box.
 - [Tor Browser Manual](https://tb-manual.torproject.org/) - Official user documentation for Tor Browser.
+- [Velvet Onion](https://github.com/itspsr/velvet-onion) - Self-hosted remote Firefox browser streamed via noVNC with all traffic routed through SOCKS5, passkeys and per-user workspaces.
 
 # Tor protocol implementations
 
