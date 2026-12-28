@@ -102,6 +102,7 @@
 - [Ricochet](https://ricochet.im/) - Jabber-based client that creates an Onion service used to rendezvous with your contacts without revealing your location or IP address.
 - [TorChat](https://github.com/prof7bit/TorChat) - Decentralized anonymous instant messenger on top of Tor Hidden Services.
 - [VaelMail](https://vaelmail.com) - Privacy-first webmail with a native Tor v3 onion service (`http://5gxnpixptykyv5fchr2qidjbrazjewswx77ddrqowpcmwmmgll57daid.onion`), 16-digit account keys, and zero phone verification. Hosted in Sweden.
+- [Umbera](https://umbera.app/anonymous-messenger) - Closed-source messaging and calling app with built-in Tor (off by default) for chats, voice, and video calls; no phone number or email to sign up.
 
 # Offensive tools
 
