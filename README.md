@@ -125,6 +125,7 @@
 - [The Amnesic Incognito Live System (TAILS)](https://www.torproject.org/getinvolved/volunteer.html.en#project-tails) - Live CD/USB distribution preconfigured so that everything is safely routed through Tor and leaves no trace on the local system.
 - [tor-ramdisk](https://www.torproject.org/getinvolved/volunteer.html.en#project-torramdisk) - uClibc-based micro Linux distribution whose sole purpose is to securely host a Tor server purely in RAM.
 - [Whonix](https://whonix.org/) - Desktop operating system that can be run in various configurations, which routes the entire user's desktop environment and OS through Tor.
+- [MeshTor OS](https://github.com/gary23w/meshtor) - Debian-based live and installable Linux desktop that connects peers over onion services with an embedded Arti client and routes its browser through Tor.
 
 # Pluggable transports
 
